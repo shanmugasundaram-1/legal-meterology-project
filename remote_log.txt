@@ -1,0 +1,2 @@
+origin	https://github.com/shanmugasundaram-1/legal-meterology-project.git (fetch)
+origin	https://github.com/shanmugasundaram-1/legal-meterology-project.git (push)

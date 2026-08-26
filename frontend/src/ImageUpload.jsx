@@ -144,7 +144,7 @@ const ImageUpload = () => {
           onClick={handleUpload}
           disabled={images.length === 0 || isUploading}
           className="btn-primary"
-          style={{ opacity: (images.length === 0 || isUploading) ? 0.5 : 1, minWidth: '180px', padding: '12px 24px', background: '#3b82f6', color: 'white', borderRadius: '8px', border: 'none', fontWeight: 'bold', cursor: 'pointer' }}
+          style={{ opacity: (images.length === 0 || isUploading) ? 0.5 : 1, minWidth: '180px', padding: '12px 24px', background: 'var(--accent-primary)', color: 'white', borderRadius: '8px', border: 'none', fontWeight: 'bold', cursor: 'pointer' }}
         >
           {isUploading ? 'Processing All...' : 'Submit & Scan'}
         </button>

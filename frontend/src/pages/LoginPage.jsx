@@ -61,8 +61,8 @@ function LoginPage() {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin"
                 required
-                style={{ width: '100%', padding: '12px 16px 12px 48px', background: 'rgba(0,0,0,0.3)', border: '1px solid var(--border-color)', borderRadius: '8px', color: 'white', fontSize: '0.95rem', outline: 'none', transition: 'border-color 0.2s', boxShadow: 'inset 0 2px 4px 0 rgba(0,0,0,0.2)' }}
-                onFocus={(e) => e.target.style.borderColor = 'rgba(255,255,255,0.3)'}
+                style={{ width: '100%', padding: '12px 16px 12px 48px', background: 'var(--bg-secondary)', border: '1px solid var(--border-color)', borderRadius: '8px', color: 'var(--text-primary)', fontSize: '0.95rem', outline: 'none', transition: 'border-color 0.2s', boxShadow: 'inset 0 2px 4px 0 rgba(0,0,0,0.05)' }}
+                onFocus={(e) => e.target.style.borderColor = 'var(--accent-primary)'}
                 onBlur={(e) => e.target.style.borderColor = 'var(--border-color)'}
               />
             </div>
@@ -71,7 +71,7 @@ function LoginPage() {
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
               <label style={{ fontSize: '0.85rem', fontWeight: '500', color: 'var(--text-secondary)' }}>Password</label>
-              <a href="#" style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: '500', transition: 'color 0.2s' }} onMouseOver={(e) => e.target.style.color = 'white'} onMouseOut={(e) => e.target.style.color = 'var(--text-secondary)'}>Forgot password?</a>
+              <a href="#" style={{ fontSize: '0.85rem', color: 'var(--accent-primary)', fontWeight: '500', transition: 'opacity 0.2s' }} onMouseOver={(e) => e.target.style.opacity = '0.8'} onMouseOut={(e) => e.target.style.opacity = '1'}>Forgot password?</a>
             </div>
             <div style={{ position: 'relative' }}>
               <div style={{ position: 'absolute', left: '16px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)' }}>
@@ -83,8 +83,8 @@ function LoginPage() {
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
                 required
-                style={{ width: '100%', padding: '12px 16px 12px 48px', background: 'rgba(0,0,0,0.3)', border: '1px solid var(--border-color)', borderRadius: '8px', color: 'white', fontSize: '0.95rem', outline: 'none', transition: 'border-color 0.2s', boxShadow: 'inset 0 2px 4px 0 rgba(0,0,0,0.2)' }}
-                onFocus={(e) => e.target.style.borderColor = 'rgba(255,255,255,0.3)'}
+                style={{ width: '100%', padding: '12px 16px 12px 48px', background: 'var(--bg-secondary)', border: '1px solid var(--border-color)', borderRadius: '8px', color: 'var(--text-primary)', fontSize: '0.95rem', outline: 'none', transition: 'border-color 0.2s', boxShadow: 'inset 0 2px 4px 0 rgba(0,0,0,0.05)' }}
+                onFocus={(e) => e.target.style.borderColor = 'var(--accent-primary)'}
                 onBlur={(e) => e.target.style.borderColor = 'var(--border-color)'}
               />
             </div>
@@ -96,7 +96,7 @@ function LoginPage() {
         </form>
 
         <div style={{ marginTop: '32px', textAlign: 'center', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-          Don't have an account? <Link to="/signup" style={{ color: 'white', fontWeight: '500' }}>Create one</Link>
+          Don't have an account? <Link to="/signup" style={{ color: 'var(--accent-primary)', fontWeight: '600' }}>Create one</Link>
         </div>
       </div>
     </div>
