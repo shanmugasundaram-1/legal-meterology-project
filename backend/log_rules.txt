@@ -1,0 +1,6 @@
+manufacturer_details, is_active: True
+commodity_name, is_active: True
+net_qty, is_active: True
+mrp, is_active: True
+mfg_date, is_active: True
+consumer_care, is_active: True

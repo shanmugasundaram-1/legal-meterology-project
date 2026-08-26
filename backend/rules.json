@@ -1,0 +1,8 @@
+{
+  "manufacturer_details": "(?i).*",
+  "commodity_name": "(?i).*",
+  "net_qty": "(?i)\\d+\\s*(g|kg|ml|l|mg|pcs|units)",
+  "mrp": "(?i)(mrp|rs\\.?|₹|incl[a-z]*\\.?\\s*of\\s*all\\s*tax(es)?|price)",
+  "mfg_date": "(?i)(mfg|mfd|pkd|packed|batch|date|0[1-9]|1[0-2])[\\/\\-]\\d{4}|(0[1-9]|[12]\\d|3[01])[\\/\\-](0[1-9]|1[0-2])[\\/\\-]\\d{2,4}|[a-z]{3}\\s*\\d{4}",
+  "consumer_care": "(?i)(consumer|toll\\s*free|care|phone|ph|tel|email|@)"
+}

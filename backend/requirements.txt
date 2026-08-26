@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+
+opencv-python
+mistralai
+reportlab
+passlib
+bcrypt
+python-jose
+cryptography
